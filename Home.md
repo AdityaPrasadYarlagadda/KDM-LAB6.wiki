@@ -80,3 +80,9 @@ case 9:iterations=150,offset=1.2,eval_every=20
 case 10:iterations=25,offset=1.2,eval_every=25
 
 ![](https://github.com/AdityaPrasadYarlagadda/KDM-LAB6/blob/main/Documents/visualization/visual10.PNG)
+
+[Github](https://github.com/AdityaPrasadYarlagadda/KDM-LAB6)
+
+[Google Colab](https://colab.research.google.com/github/AdityaPrasadYarlagadda/KDM-LAB6/blob/main/Kdm_icp6.ipynb)
+
+[Youtube](https://youtu.be/aFOPBVHEWtI)
